@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   4718	    212	     15	   4945	   1351	F:\Automated_Parking_Lot_System\Automated_Parking_Lot_System\release\akl155.elf
